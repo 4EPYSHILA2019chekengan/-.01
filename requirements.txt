@@ -1,0 +1,1 @@
+# Используются стандартные библиотеки Python 3 (sqlite3, tkinter, unittest)
